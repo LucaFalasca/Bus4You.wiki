@@ -20,4 +20,5 @@ Functional Requirements:
 * The system must be able to search for stops near the location specified by the user
 * The system must notify users to indicate acceptance of the route
 * The system must recalculate the route if a reservation is canceled or not accepted
+* The system must be able to calculate the route price based on the associated distance, time, and fare data
 
