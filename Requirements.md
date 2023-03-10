@@ -15,3 +15,9 @@ User Stories:
 * As a user, I want to see the bus route assigned to my reservation to get a better understanding of the route
 
 Functional Requirements:
+* The system should send a booking confirmation to the user and driver
+* The system must be able to search and retrieve the path corresponding to the specified ID
+* The system must be able to search for stops near the location specified by the user
+* The system must notify users to indicate acceptance of the route
+* The system must recalculate the route if a reservation is canceled or not accepted
+
