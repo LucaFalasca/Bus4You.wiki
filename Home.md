@@ -5,4 +5,4 @@ Il sistema che vogliamo sviluppare è un servizio di trasporto pubblico innovati
 * E' un sistema auto adattativo perché permette di gestire in maniera dinamica l’affluenza inattesa di persone.
 * Permette di equilibrare il congestionamento delle fermate con tanta affluenza.
 * Permette di raccogliere informazioni per un piano urbanistico più efficiente.
-* Ottimizzazione dell’utilizzo degli autobus totali a disposizione degli utenti .
+* Ottimizzazione dell’utilizzo degli autobus totali a disposizione degli utenti.
