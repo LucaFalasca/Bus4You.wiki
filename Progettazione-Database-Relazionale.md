@@ -11,3 +11,5 @@
 ![Schema Logico Bus4You (1)](https://github.com/LucaFalasca/Bus4You/assets/30274870/d678dae5-a1e7-4386-8dad-c4e92f6cea7b)
 
 # Schema MySqlWorkbench
+[MySqlWorkbenchEr.pdf.pdf]()
+[MySqlWorkbenchEr.pdf (1)]()
