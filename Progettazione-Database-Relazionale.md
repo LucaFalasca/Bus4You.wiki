@@ -12,3 +12,4 @@
 
 # Schema MySqlWorkbench
 [er_bus4you.pdf](https://github.com/LucaFalasca/Bus4You/files/11637210/er_bus4you.pdf)
+![er_bus4you-1](https://github.com/LucaFalasca/Bus4You/assets/56634851/40edbf6d-e3f0-4106-904e-4ecb7b274174)
