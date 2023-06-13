@@ -1,2 +1,2 @@
 https://github.com/LucaFalasca/Bus4You/blob/5-iteration/docs/kafkaNotification.drawio
-![kafka](https://github.com/LucaFalasca/Bus4You/assets/56634851/759d57ae-3a52-4b1a-9ed6-b6c913283032)
+<img width="787" alt="kafka" src="https://github.com/LucaFalasca/Bus4You/assets/56634851/b6d8bfd9-a722-4b7b-9aaa-ba7078672d42">
