@@ -1,2 +1,2 @@
-https://github.com/LucaFalasca/Bus4You/blob/5-iteration/docs/RabbitMQNotification.drawio
-<img width="616" alt="RabbitMQNotify" src="https://github.com/LucaFalasca/Bus4You/assets/56634851/0544aa5d-0d04-4d72-a96a-bbb867dc2653">
+https://github.com/LucaFalasca/Bus4You/blob/6-iteration/docs/RabbitMQNotification.drawio
+![RabbitMQNotification](https://github.com/LucaFalasca/Bus4You/assets/56634851/c7ab542f-5f6c-4bbb-88d9-780162b7c52a)
